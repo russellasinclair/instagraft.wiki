@@ -20,9 +20,13 @@ the class graft, not both—decide whether the adjustments
 from its class or the adjustments from its creature type are
 more important and apply only those
 
+***
+
 1. Creature Subtype Graft Modifiers
 A creature subtype graft gives a description of the subtype,
 followed by specific traits innate to that creature subtype.
+
+***
 
 1. Class Graft Modifiers
 A class graft begins with a brief description of the class and
@@ -82,6 +86,8 @@ If a class feature option has a level requirement, you can pick
 one from the lower-level set of options if you so choose. For
 instance, if a class graft grants a 6th-level operative exploit,
 you can choose a 2nd-level operative exploit instead.
+
+***
 
 1. Template Graft
 In this optional step, you can apply a template graft to an
