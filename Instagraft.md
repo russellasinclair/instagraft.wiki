@@ -3,6 +3,7 @@
 1. Creature Type Graft Modifiers
 A creature type graft opens with a description of the creature
 type, followed by traits and adjustments entries.
+
 **Traits**: The listed traits are usually innate to all creatures of
 the type, so it is recommended that a creature with this type gain
 them. The traits entry includes special abilities (descriptions of
@@ -29,13 +30,17 @@ then moves on to the following sections.
 Special Rules: If the graft requires some tinkering beyond
 the normal rules for class grafts, the graft has a special rules
 entry describing it.
+
 **Required Array**: This entry lists which array an NPC has to
 use to receive the class graft.
+
 **Adjustments**: These adjustments change some of the
 statistics provided by the array.
+
 **Skills**: The class graft might also list skills, categorized as
 master or good, that count toward the skills granted by the
 NPC’s array.
+
 **Ability Score Modifiers**: This lists the ability score modifiers
 that are usually highest for this class. They’re in order from
 highest to lowest, but you can mix them up as you see fit.
@@ -49,12 +54,14 @@ suggests an item of “CR – 1,” you would give it level 1 gear. As
 mentioned on page 128, you can skew the creature’s gear by a
 few levels, though you might need to make other adjustments
 to its statistics if you do so.
+
 **Abilities by CR**: Depending on the NPC’s CR, it gains a
 certain number of class features from the chosen class and
 potentially some special abilities of your choosing; these
 replace the special abilities the creature receives from the
 array. The NPC’s CR corresponds to its effective class level, so
 a CR 3 creature would be a 3rd-level mechanic.
+
 Apply the abilities from the entry that matches your NPC’s
 CR or the next-lowest CR. For instance, if you are creating
 a CR 4 NPC and the class graft lists abilities for only CR 3
@@ -66,6 +73,7 @@ would normally get from the array. Still, if there are special
 abilities your NPC absolutely needs, you can add them in.
 Just be careful not to make your NPC too powerful for the
 CR you chose.
+
 When you pick a class feature that improves another class
 feature, the NPC is assumed to also have all the prerequisites.
 For example, if you took quick inspiring boost for a CR 4 envoy,
