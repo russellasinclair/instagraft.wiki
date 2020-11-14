@@ -1,6 +1,6 @@
 # To Do List
 
-1. Creature Type Graft Modifiers
+## Creature Type Graft Modifiers
 A creature type graft opens with a description of the creature
 type, followed by traits and adjustments entries.
 
@@ -22,13 +22,13 @@ more important and apply only those
 
 ***
 
-1. Creature Subtype Graft Modifiers
+## Creature Subtype Graft Modifiers
 A creature subtype graft gives a description of the subtype,
 followed by specific traits innate to that creature subtype.
 
 ***
 
-1. Class Graft Modifiers
+## Class Graft Modifiers
 A class graft begins with a brief description of the class and
 then moves on to the following sections.
 Special Rules: If the graft requires some tinkering beyond
@@ -89,7 +89,7 @@ you can choose a 2nd-level operative exploit instead.
 
 ***
 
-1. Template Graft
+## Template Graft
 In this optional step, you can apply a template graft to an
 NPC to transform it in some way. Template grafts appear in
 certain alien entries (such as the nihili template graft on page
